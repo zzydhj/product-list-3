@@ -8,12 +8,13 @@
     "2026-11-02 采纳：card-holder.categories 34 → 31；TPU.perGroup {\"PSA Back Single Panel\":48,\"PSA Single Panel No Glitter\":5,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"PSA no Plate\":41,\"BGS with panel\":14,\"BGS Single Panel No Glitter\":5,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":12,\"TAG Single Panel No Glitter\":5,\"PSA Glossy Finish No Plate\":3} → {\"PSA Back Single Panel\":53,\"PSA Single Panel No Glitter\":0,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"PSA no Plate\":41,\"BGS with panel\":19,\"BGS Single Panel No Glitter\":0,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"TAG Single Panel No Glitter\":0,\"PSA Glossy Finish No Plate\":3}（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））",
     "2026-11-02 采纳：TPU.perGroup {\"PSA Back Single Panel\":53,\"PSA Single Panel No Glitter\":0,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"PSA no Plate\":41,\"BGS with panel\":19,\"BGS Single Panel No Glitter\":0,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"TAG Single Panel No Glitter\":0,\"PSA Glossy Finish No Plate\":3} → {\"PSA Back Single Panel\":53,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"PSA no Plate\":41,\"BGS with panel\":19,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"PSA Glossy Finish No Plate\":3}（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））",
     "2026-11-20 采纳：card-holder.live 413 → 414；card-holder.perGroup {\"Grading Slab Protection\":182,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":125,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16} → {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":125,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16}；TPU.live 182 → 183；TPU.perGroup {\"PSA Back Single Panel\":53,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"PSA no Plate\":41,\"BGS with panel\":19,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"PSA Glossy Finish No Plate\":3} → {\"PSA Back Single Panel\":54,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"BGS with panel\":19,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"PSA no Plate\":41,\"PSA Glossy Finish No Plate\":3}；catalog.live 413 → 414；catalog-tpu.live 182 → 183（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））",
-    "2026-12-04 采纳：card-holder.live 414 → 415；card-holder.perGroup {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":125,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16} → {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":126,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16}；catalog.live 414 → 415（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））"
+    "2026-12-04 采纳：card-holder.live 414 → 415；card-holder.perGroup {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":125,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16} → {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":126,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16}；catalog.live 414 → 415（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））",
+    "2026-12-09 采纳：card-holder.live 415 → 418；card-holder.perGroup {\"Grading Slab Protection\":183,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":126,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16} → {\"Grading Slab Protection\":186,\"Silicone Bumper\":40,\"PSA/BGS Aluminum\":126,\"Magnetic PSA Base\":11,\"Acrylic display box\":23,\"PP Card Binder\":16,\"PP Card Divider\":16}；TPU.live 183 → 186；TPU.perGroup {\"PSA Back Single Panel\":54,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"BGS with panel\":19,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"PSA no Plate\":41,\"PSA Glossy Finish No Plate\":3} → {\"PSA Back Single Panel\":57,\"PSA with Double panels\":22,\"PSA Magnetic Double Panels\":4,\"BGS with panel\":19,\"ACE with panel\":11,\"CGC with panel\":12,\"TAG with panel\":17,\"PSA no Plate\":41,\"PSA Glossy Finish No Plate\":3}；catalog.live 415 → 418；catalog-tpu.live 183 → 186（原因：未检测到型号或站点成员的增删（改的是状态、起订量、画册、顺序，或者只是重复保存））"
   ],
   "card-holder": {
-    "live": 415,
+    "live": 418,
     "perGroup": {
-      "Grading Slab Protection": 183,
+      "Grading Slab Protection": 186,
       "Silicone Bumper": 40,
       "PSA/BGS Aluminum": 126,
       "Magnetic PSA Base": 11,
@@ -31,10 +32,10 @@
     ]
   },
   "TPU": {
-    "live": 183,
+    "live": 186,
     "perGroupIsPerCategory": true,
     "perGroup": {
-      "PSA Back Single Panel": 54,
+      "PSA Back Single Panel": 57,
       "PSA with Double panels": 22,
       "PSA Magnetic Double Panels": 4,
       "BGS with panel": 19,
@@ -46,9 +47,9 @@
     }
   },
   "catalog": {
-    "live": 415
+    "live": 418
   },
   "catalog-tpu": {
-    "live": 183
+    "live": 186
   }
 }
