@@ -388,7 +388,7 @@
       "name": "HY079-D",
       "category": "PSA Back Single Panel",
       "image": "https://hande.zzydhj.com/hande/HY079-D.jpg",
-      "form": "normal",
+      "form": "hidden",
       "notes": []
     },
     {
@@ -1340,7 +1340,7 @@
       "name": "Clear",
       "category": "PSA Silicone Bumper",
       "image": "https://hande.zzydhj.com/hande/Clear.jpg",
-      "form": "normal"
+      "form": "hidden"
     },
     {
       "id": "White-9010",
